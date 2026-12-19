@@ -1,7 +1,3 @@
-# superstore-excel-dashboard
-
-
-
 \# 🛒 Super Sales US 2015 – Excel Sales Analytics Dashboard
 
 
